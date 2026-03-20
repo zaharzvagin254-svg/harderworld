@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="harderworld"
+version="1.0.0"
+displayName="Harder World"
+description='''
+Balanced difficulty mod.
+Day: mobs get x1.3 HP and damage, x1.12 speed.
+Night: mobs get x1.5 HP and damage, x1.20 speed.
+Mobs detect players from further away.
+Nether and End are always in night mode.
+'''
+
+[[dependencies.harderworld]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.harderworld]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
